@@ -1,8 +1,4 @@
-/**
- * Standalone browser fallback for RYON when hosted outside Astrocade
- * (e.g. itch.io, GitHub Pages, Netlify, or local static server).
- * Includes built-in asset URLs so you do NOT even need to copy asset_map.json.
- */
+
 
 const SAVE_KEY = 'ryon_save_v1';
 const BOARD_KEY = 'ryon_leaderboard_v1';
@@ -78,7 +74,7 @@ const BUILTIN_ASSETS = {
 export async function ensureStandaloneRuntime() {
   if (typeof window === 'undefined') return;
   if (window.lib && typeof window.lib.getAsset === 'function') {
-    return; // Running inside Astrocade host
+    return; 
   }
 
   let assetMap = { ...BUILTIN_ASSETS };
