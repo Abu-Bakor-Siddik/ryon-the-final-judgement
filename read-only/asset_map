@@ -1,0 +1,268 @@
+// Asset Map (Read-Only)
+// Edit assets in the Media tab.
+// Use these IDs alongside lib to reference assets in your code:
+//
+// Example: lib.getAsset["player_sprite"]
+
+const assets = {
+  "bg_tokyo_sky": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/88f915a3527047ddb120c7da42ffa617.webp",
+    "type": "image"
+  },
+  "bg_tokyo_mid": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/db8ac852b33845ecb3a1d9487b106bab.webp",
+    "type": "image"
+  },
+  "ryon_idle": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/646935c187364067a738a45cebbb3f5f.webp",
+    "type": "image"
+  },
+  "ryon_run": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/36e081ccc5894eefa53377a67f6115c8.webp",
+    "type": "image"
+  },
+  "ryon_run_2": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/58a44d6c01ef40b6920d0dc9b2fb5dc9.webp",
+    "type": "image"
+  },
+  "ryon_air": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c3af0931ed9f488d916820af5bc5c099.webp",
+    "type": "image"
+  },
+  "ryon_slide": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7c1028eb6a0c47e78ab502536abc96b6.webp",
+    "type": "image"
+  },
+  "tile_rooftop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/588407f5a8994f10880dc8291ed07cee.webp",
+    "type": "image"
+  },
+  "yakuza_sword": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/797338d0a8d84f4794c7d97a10d8f1c6.webp",
+    "type": "image"
+  },
+  "yakuza_gun": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/74841e62d80a47a7b62dfeab1e402e09.webp",
+    "type": "image"
+  },
+  "yakuza_heavy": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/4e22bc06d7e34efeac0ee5cbe92fb2ec.webp",
+    "type": "image"
+  },
+  "pickup_ammo": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/6484d5f680da4754b9175882c6af060d.webp",
+    "type": "image"
+  },
+  "grapple_anchor": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/59df7c24ea8c4f83afee4cc3cc134105.webp",
+    "type": "image"
+  },
+  "yakuza_boss": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/90c03cf905a8401d8b0d6cf1dab2f4ba.webp",
+    "type": "image"
+  },
+  "checkpoint_shrine": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5581e4e047124a5f8adbe8a5d47db39a.webp",
+    "type": "image"
+  },
+  "bg_bolivia_jungle": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e025e5ec0cf94ef1a2d8a37902b11aba.webp",
+    "type": "image"
+  },
+  "tile_jungle": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/06ac8c32966e44958c4e8ba2f476d1c9.webp",
+    "type": "image"
+  },
+  "enemy_soldier": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a7151affb1124217960d839e1e587c8a.webp",
+    "type": "image"
+  },
+  "boss_commander": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7e5afafc6d4342e387203764f1786338.webp",
+    "type": "image"
+  },
+  "ryon_commando": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1ab8deb0dc034464860c210428fa0381.webp",
+    "type": "image"
+  },
+  "ally_commando": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/6f23169dd0a84bda851e8f07f8cace96.webp",
+    "type": "image"
+  },
+  "ryon_tokyo_katana": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/af57248d71644926990170cea9d37684.webp",
+    "type": "image"
+  },
+  "ryon_tokyo_gun": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0aa4523d5d284fa38aaa69b9a38ed8c5.webp",
+    "type": "image"
+  },
+  "ryon_tokyo_rifle": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b33e913296f94c6bb1f80ad266c8e852.webp",
+    "type": "image"
+  },
+  "bg_dhaka_streets": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f756900bf5f6494d99e60c521a440b22.webp",
+    "type": "image"
+  },
+  "tile_dhaka": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a5813c1165ce427db0a3f27f4d96a948.webp",
+    "type": "image"
+  },
+  "boss_badsha": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/dd5b81b7f6ba4b7f9d8a31002e0a6bf8.webp",
+    "type": "image"
+  },
+  "yakuza_patrol": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/fe9c8a88613e4bbc9f49e7a53defabfa.webp",
+    "type": "image"
+  },
+  "soldier_patrol": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c595f0193d014fd5a45d138936e5cef0.webp",
+    "type": "image"
+  },
+  "bg_dhaka_sky": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3da5df4df4a44b5f99e94bcc6b98045c.webp",
+    "type": "image"
+  },
+  "yakuza_patrol_2": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5b7125ee64564870aceb66964c1cc52a.webp",
+    "type": "image"
+  },
+  "soldier_patrol_2": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/4e8de1f3565d48fc93eea2033c8371a5.webp",
+    "type": "image"
+  },
+  "bg_coxs_bazar": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bb00e4dea1734b94b44bc408f92e751a.webp",
+    "type": "image"
+  },
+  "tile_resort": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f247406949654ed3905104202edd62a0.webp",
+    "type": "image"
+  },
+  "enemy_cid": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/59fa8e5cfdec49729599e4664a7adb93.webp",
+    "type": "image"
+  },
+  "boss_charles": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f43439c8e44641edb40342ecadef294d.webp",
+    "type": "image"
+  },
+  "bg_newyork": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/79a897aace804eef87eaa374e7d521ff.webp",
+    "type": "image"
+  },
+  "tile_newyork": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5cb7276eb7604942b4c0251e6cdfc41f.webp",
+    "type": "image"
+  },
+  "dhaka_gangster": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/fc3ed9560cd24470ad0bbd65681e44ef.webp",
+    "type": "image"
+  },
+  "bolivia_heavy": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/6bb03a619f7b4c35945f34b2ddce3e44.webp",
+    "type": "image"
+  },
+  "cid_heavy": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/6c1455977ed54f6fabe4e0eb98de5cbd.webp",
+    "type": "image"
+  },
+  "boss_charles_final": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bca6f14a97e84277a81194deb03dc871.webp",
+    "type": "image"
+  },
+  "prop_car": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/008bd1de24894330bdcc54e483bfcfc2.webp",
+    "type": "image"
+  },
+  "prop_crate": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5a23dc586f9d4795adf90ae04553253a.webp",
+    "type": "image"
+  },
+  "prop_tree": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1f184b479ac747a39ecf28e49eaba20b.webp",
+    "type": "image"
+  },
+  "prop_heli": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b0ee2fb3b83d4295a122ee5d9a1d7ba9.webp",
+    "type": "image"
+  },
+  "char_mahi": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cc579d9a96244481a578713c7b3b5535.webp",
+    "type": "image"
+  },
+  "bg_ryon_home": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9124a2dd866f47ba8449708b42e6ec35.webp",
+    "type": "image"
+  },
+  "ryon_white_suit": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ce5d72e3a0c34bdb9af45a764edbe9e8.webp",
+    "type": "image"
+  },
+  "bgm_tokyo": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/c547a69dd5984fcca156ec06b0ade104.mp3",
+    "type": "audio"
+  },
+  "sfx_jump": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/182b720cb1664041ad631b06cba1d022.mp3",
+    "type": "audio"
+  },
+  "sfx_dash": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/e785b4d0e7fa4ed3b71b69cb7be24748.mp3",
+    "type": "audio"
+  },
+  "sfx_land": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/bd5b707f394e4a6f907a21fca347fa70.mp3",
+    "type": "audio"
+  },
+  "sfx_katana": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f7f253af392847828a08bc4b5801f31c.mp3",
+    "type": "audio"
+  },
+  "sfx_pistol": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/d71cf58b791947698cc3ca810dba8dff.mp3",
+    "type": "audio"
+  },
+  "sfx_rifle": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/8f961eab14814054a0dadecd9283dc99.mp3",
+    "type": "audio"
+  },
+  "sfx_reload": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/deb38c152ff2497b9968b0fd1ca902b7.mp3",
+    "type": "audio"
+  },
+  "sfx_hit": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/2da4a04061124de28f9d76456be878a3.mp3",
+    "type": "audio"
+  },
+  "sfx_grapple": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/3418a7ce162c424199a775b582c4d1c0.mp3",
+    "type": "audio"
+  },
+  "sfx_takedown": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/03d3d721cdc34241b7f093e062095c8c.mp3",
+    "type": "audio"
+  },
+  "bgm_boss": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/30e4648e9884466aade4d4a0e81a716c.mp3",
+    "type": "audio"
+  },
+  "bgm_bolivia": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/5951011b456c4ffd91b4156763585b50.mp3",
+    "type": "audio"
+  },
+  "bgm_dhaka": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/a7d6eee779414a33947b55c0d3d8bdce.mp3",
+    "type": "audio"
+  },
+  "bgm_coxs": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/53c272f5faa745beb4eb49a92983b39b.mp3",
+    "type": "audio"
+  },
+  "bgm_newyork": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f9e7bd4007374d6a8a59cd0b20409137.mp3",
+    "type": "audio"
+  }
+};

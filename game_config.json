@@ -1,0 +1,590 @@
+{
+  "physics": {
+    "runSpeed": 420,
+    "jumpVelocity": 760,
+    "doubleJumpVelocity": 660,
+    "gravity": 1950,
+    "maxFallSpeed": 1050,
+    "dashSpeed": 680,
+    "dashDuration": 0.22,
+    "slideDuration": 0.28,
+    "dashCooldown": 0.36,
+    "wallSlideSpeed": 180,
+    "wallJumpX": 470,
+    "wallJumpY": 740,
+    "coyoteTime": 0.1,
+    "jumpBufferTime": 0.11
+  },
+  "world": {
+    "width": 5200,
+    "height": 1400,
+    "spawn": {
+      "x": 160,
+      "y": 936
+    },
+    "platforms": [
+      {
+        "id": "ground",
+        "x": 0,
+        "y": 1020,
+        "w": 5200,
+        "h": 380,
+        "kind": "solid"
+      },
+      {
+        "id": "wall_left",
+        "x": 0,
+        "y": 0,
+        "w": 40,
+        "h": 1400,
+        "kind": "solid"
+      },
+      {
+        "id": "wall_right",
+        "x": 5160,
+        "y": 0,
+        "w": 40,
+        "h": 1400,
+        "kind": "solid"
+      },
+      {
+        "id": "plat_step1",
+        "x": 290,
+        "y": 900,
+        "w": 150,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "beam_slide",
+        "x": 500,
+        "y": 860,
+        "w": 230,
+        "h": 100,
+        "kind": "solid"
+      },
+      {
+        "id": "plat_high_left",
+        "x": 210,
+        "y": 700,
+        "w": 230,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "secret_west",
+        "x": 70,
+        "y": 460,
+        "w": 210,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "plat_mid1",
+        "x": 800,
+        "y": 790,
+        "w": 190,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "roof_west",
+        "x": 620,
+        "y": 540,
+        "w": 320,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "chimney_left",
+        "x": 1080,
+        "y": 520,
+        "w": 44,
+        "h": 360,
+        "kind": "solid"
+      },
+      {
+        "id": "chimney_right",
+        "x": 1300,
+        "y": 460,
+        "w": 48,
+        "h": 560,
+        "kind": "solid"
+      },
+      {
+        "id": "roof_deck",
+        "x": 1348,
+        "y": 460,
+        "w": 340,
+        "h": 32,
+        "kind": "solid"
+      },
+      {
+        "id": "plat_right_mid",
+        "x": 1560,
+        "y": 790,
+        "w": 210,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "pillar_right",
+        "x": 1930,
+        "y": 760,
+        "w": 72,
+        "h": 260,
+        "kind": "solid"
+      },
+      {
+        "id": "roof_east1",
+        "x": 1800,
+        "y": 570,
+        "w": 180,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "roof_east2",
+        "x": 2070,
+        "y": 460,
+        "w": 260,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "secret_east",
+        "x": 2160,
+        "y": 740,
+        "w": 200,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "tk_mid_block",
+        "x": 2520,
+        "y": 840,
+        "w": 260,
+        "h": 110,
+        "kind": "solid"
+      },
+      {
+        "id": "tk_mid_cat1",
+        "x": 2460,
+        "y": 650,
+        "w": 320,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "tk_mid_cat2",
+        "x": 2900,
+        "y": 760,
+        "w": 300,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "tk_mid_cat3",
+        "x": 3320,
+        "y": 620,
+        "w": 340,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "tk_tower_wall",
+        "x": 3740,
+        "y": 560,
+        "w": 52,
+        "h": 460,
+        "kind": "solid"
+      },
+      {
+        "id": "tk_tower_deck",
+        "x": 3792,
+        "y": 560,
+        "w": 320,
+        "h": 28,
+        "kind": "solid"
+      },
+      {
+        "id": "tk_vert_1",
+        "x": 1120,
+        "y": 320,
+        "w": 180,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "tk_vert_2",
+        "x": 1340,
+        "y": 190,
+        "w": 220,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "tk_vert_3",
+        "x": 3520,
+        "y": 390,
+        "w": 200,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "tk_vert_4",
+        "x": 3790,
+        "y": 240,
+        "w": 240,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "boss_gate_top",
+        "x": 4220,
+        "y": 0,
+        "w": 48,
+        "h": 760,
+        "kind": "solid"
+      },
+      {
+        "id": "boss_catwalk_l",
+        "x": 4380,
+        "y": 760,
+        "w": 220,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "boss_catwalk_r",
+        "x": 4820,
+        "y": 760,
+        "w": 220,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "boss_catwalk_mid",
+        "x": 4600,
+        "y": 560,
+        "w": 220,
+        "h": 24,
+        "kind": "oneway"
+      },
+      {
+        "id": "crane_mount_1",
+        "x": 420,
+        "y": 490,
+        "w": 110,
+        "h": 24,
+        "kind": "solid"
+      },
+      {
+        "id": "crane_mount_2",
+        "x": 960,
+        "y": 330,
+        "w": 120,
+        "h": 24,
+        "kind": "solid"
+      },
+      {
+        "id": "crane_mount_3",
+        "x": 1410,
+        "y": 240,
+        "w": 120,
+        "h": 24,
+        "kind": "solid"
+      },
+      {
+        "id": "crane_mount_4",
+        "x": 1710,
+        "y": 380,
+        "w": 120,
+        "h": 24,
+        "kind": "solid"
+      },
+      {
+        "id": "crane_mount_5",
+        "x": 1980,
+        "y": 250,
+        "w": 120,
+        "h": 24,
+        "kind": "solid"
+      },
+      {
+        "id": "crane_mount_6",
+        "x": 2820,
+        "y": 380,
+        "w": 120,
+        "h": 24,
+        "kind": "solid"
+      },
+      {
+        "id": "crane_mount_7",
+        "x": 3560,
+        "y": 350,
+        "w": 120,
+        "h": 24,
+        "kind": "solid"
+      },
+      {
+        "id": "crane_mount_8",
+        "x": 4440,
+        "y": 420,
+        "w": 110,
+        "h": 24,
+        "kind": "solid"
+      },
+      {
+        "id": "crane_mount_9",
+        "x": 4880,
+        "y": 420,
+        "w": 110,
+        "h": 24,
+        "kind": "solid"
+      }
+    ],
+    "enemies": [
+      {
+        "id": "yak_1",
+        "type": "sword",
+        "x": 790,
+        "y": 936,
+        "patrolMin": 740,
+        "patrolMax": 980
+      },
+      {
+        "id": "yak_2",
+        "type": "gun",
+        "x": 850,
+        "y": 706,
+        "patrolMin": 800,
+        "patrolMax": 960
+      },
+      {
+        "id": "yak_3",
+        "type": "sword",
+        "x": 710,
+        "y": 456,
+        "patrolMin": 630,
+        "patrolMax": 910
+      },
+      {
+        "id": "yak_4",
+        "type": "heavy",
+        "x": 1460,
+        "y": 936,
+        "patrolMin": 1360,
+        "patrolMax": 1680
+      },
+      {
+        "id": "yak_5",
+        "type": "gun",
+        "x": 1490,
+        "y": 376,
+        "patrolMin": 1360,
+        "patrolMax": 1650
+      },
+      {
+        "id": "yak_6",
+        "type": "sword",
+        "x": 1620,
+        "y": 706,
+        "patrolMin": 1570,
+        "patrolMax": 1740
+      },
+      {
+        "id": "yak_7",
+        "type": "heavy",
+        "x": 2110,
+        "y": 936,
+        "patrolMin": 2020,
+        "patrolMax": 2460
+      },
+      {
+        "id": "yak_8",
+        "type": "gun",
+        "x": 2140,
+        "y": 376,
+        "patrolMin": 2080,
+        "patrolMax": 2310
+      },
+      {
+        "id": "yak_9",
+        "type": "sword",
+        "x": 2600,
+        "y": 566,
+        "patrolMin": 2470,
+        "patrolMax": 2760
+      },
+      {
+        "id": "yak_10",
+        "type": "gun",
+        "x": 3020,
+        "y": 676,
+        "patrolMin": 2910,
+        "patrolMax": 3180
+      },
+      {
+        "id": "yak_11",
+        "type": "heavy",
+        "x": 3140,
+        "y": 936,
+        "patrolMin": 2840,
+        "patrolMax": 3420
+      },
+      {
+        "id": "yak_12",
+        "type": "sword",
+        "x": 3460,
+        "y": 536,
+        "patrolMin": 3330,
+        "patrolMax": 3640
+      },
+      {
+        "id": "yak_13",
+        "type": "gun",
+        "x": 3920,
+        "y": 476,
+        "patrolMin": 3800,
+        "patrolMax": 4090
+      },
+      {
+        "id": "yak_14",
+        "type": "heavy",
+        "x": 3950,
+        "y": 936,
+        "patrolMin": 3810,
+        "patrolMax": 4190
+      },
+      {
+        "id": "boss_tokyo",
+        "type": "boss",
+        "x": 4840,
+        "y": 920,
+        "patrolMin": 4320,
+        "patrolMax": 5120
+      }
+    ],
+    "pickups": [
+      {
+        "id": "ammo_1",
+        "kind": "ammo",
+        "x": 340,
+        "y": 664
+      },
+      {
+        "id": "intel_1",
+        "kind": "intel",
+        "x": 130,
+        "y": 424
+      },
+      {
+        "id": "ammo_2",
+        "kind": "ammo",
+        "x": 1160,
+        "y": 984
+      },
+      {
+        "id": "ammo_3",
+        "kind": "ammo",
+        "x": 1520,
+        "y": 424
+      },
+      {
+        "id": "ammo_4",
+        "kind": "ammo",
+        "x": 2620,
+        "y": 614
+      },
+      {
+        "id": "intel_2",
+        "kind": "intel",
+        "x": 3480,
+        "y": 584
+      },
+      {
+        "id": "ammo_5",
+        "kind": "ammo",
+        "x": 3960,
+        "y": 524
+      },
+      {
+        "id": "ammo_6",
+        "kind": "ammo",
+        "x": 4460,
+        "y": 724
+      },
+      {
+        "id": "ammo_7",
+        "kind": "ammo",
+        "x": 4920,
+        "y": 724
+      }
+    ],
+    "grapplePoints": [
+      {
+        "id": "grp_1",
+        "x": 475,
+        "y": 514
+      },
+      {
+        "id": "grp_2",
+        "x": 1020,
+        "y": 354
+      },
+      {
+        "id": "grp_3",
+        "x": 1470,
+        "y": 264
+      },
+      {
+        "id": "grp_4",
+        "x": 1770,
+        "y": 404
+      },
+      {
+        "id": "grp_5",
+        "x": 2040,
+        "y": 274
+      },
+      {
+        "id": "grp_6",
+        "x": 2880,
+        "y": 404
+      },
+      {
+        "id": "grp_7",
+        "x": 3620,
+        "y": 374
+      },
+      {
+        "id": "grp_8",
+        "x": 4495,
+        "y": 444
+      },
+      {
+        "id": "grp_9",
+        "x": 4935,
+        "y": 444
+      }
+    ],
+    "checkpoints": [
+      {
+        "id": "cp_1",
+        "x": 2070,
+        "y": 924
+      },
+      {
+        "id": "cp_2",
+        "x": 3840,
+        "y": 464
+      }
+    ]
+  },
+  "persistent_storage_config": {
+    "leaderboard": {
+      "sort_ascending": false
+    }
+  }
+}
